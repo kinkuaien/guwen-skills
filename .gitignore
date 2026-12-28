@@ -1,0 +1,7 @@
+/work/
+/.serena/
+/五体修缮记录.md
+.DS_Store
+__pycache__/
+*.zip
+.env*

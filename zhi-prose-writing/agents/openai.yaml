@@ -1,0 +1,4 @@
+interface:
+  display_name: "古典志体写作"
+  short_description: "以《项脊轩志》为范本创作、改写和审校文言志体散文"
+  default_prompt: "用 $zhi-prose-writing，根据我提供的材料写一篇古典志体散文。"

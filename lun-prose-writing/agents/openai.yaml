@@ -1,0 +1,4 @@
+interface:
+  display_name: "古典论体写作"
+  short_description: "以苏洵《六国论》为范本创作、改写和审校文言论体"
+  default_prompt: "用 $lun-prose-writing，根据我的论题和材料写一篇古典文言论体。"
