@@ -6,6 +6,7 @@
 
 | 想写什么 | Skill | 主要范本 |
 | --- | --- | --- |
+| 写七言八句的近体诗，次韵、炼句或审校中二联 | [七律](qilv-writing/SKILL.md) | 白居易《钱塘湖春行》、杜甫《客至》《闻官军收河南河北》 |
 | 开馆作序、临行赠言，讲究对偶与声气 | [骈文](pianwen-writing/SKILL.md) | 王勃《滕王阁序》 |
 | 借一件事辨明一层道理 | [说](shuo-writing/SKILL.md) | 《师说》《马说》《爱莲说》《捕蛇者说》 |
 | 解释成败，回应异议，权衡数种原因 | [论](lun-prose-writing/SKILL.md) | 苏洵《六国论》 |
@@ -17,9 +18,22 @@
 
 在 Codex 中输入下面这句话。只装一体时保留对应的目录名即可。
 
-> 请用 $skill-installer 从 GitHub 仓库 kinkuaien/guwen-skills 安装以下六个目录中的技能。pianwen-writing、shuo-writing、lun-prose-writing、zhi-prose-writing、shishuo-writing、xiwen-writing。
+> 请用 $skill-installer 从 GitHub 仓库 kinkuaien/guwen-skills 安装以下七个目录中的技能。qilv-writing、pianwen-writing、shuo-writing、lun-prose-writing、zhi-prose-writing、shishuo-writing、xiwen-writing。
 
-也可下载 [v0.1.0](https://github.com/kinkuaien/guwen-skills/releases/tag/v0.1.0) 并解压，把需要的整个技能目录复制到 `~/.codex/skills/` 下。保留目录内的参考文件和脚本。已有同名目录时先备份。重新打开 Codex 后试写。
+也可下载 [古文写作 Skills v0.2.0.zip](https://github.com/kinkuaien/guwen-skills/releases/download/v0.2.0/Skills.v0.2.0.zip) 并解压，把需要的整个技能目录复制到 `~/.codex/skills/` 下。保留目录内的参考文件、脚本和数据。已有同名目录时先备份。重新打开 Codex 后试写。
+
+## 七律试写
+
+> 用 $qilv-writing 写一首七律《山村夜归》。家人留了一盏灯。用平水韵，结尾不要点破谁在等我。
+
+> 用 $qilv-writing 次韵杜甫《客至》，依次押来、开、醅、杯。改写为在城里小屋招待老友，不套用原诗的门径、邻翁。
+
+见[声律与查韵](qilv-writing/references/meter.md)、[试作与改笔](qilv-writing/references/revision.md)。在仓库根目录可用 Python 3 离线初检。稿件只放诗的正文，不含标题。脚本保留多读候选，不能代替语境辨音和对仗审读。
+
+```sh
+python3 qilv-writing/scripts/check_qilv.py --lookup 东冬白行
+python3 qilv-writing/scripts/check_qilv.py 稿件.txt
+```
 
 ## 同一件事，三种写法
 
@@ -40,6 +54,6 @@ python3 pianwen-writing/scripts/check_source.py
 python3 pianwen-writing/scripts/check_text.py 稿件.txt --source pianwen-writing/references/source.txt
 ```
 
-古文底本出处见各目录。韵书资料来自 [Project NK2028](https://github.com/nk2028/tshet-uinh-data)（CC0-1.0），通过 [TshetUinh.js](https://github.com/nk2028/tshet-uinh-js) 0.15.4 检索，字形转换使用 [OpenCC-JS](https://www.npmjs.com/package/opencc-js) 1.4.2。仓库未打包这些工具。原典、第三方材料及本项目分析应分别看待。
+古文底本出处见各目录。七律离线韵表整理自[凑韵](https://github.com/hulbji/couyun/tree/1744e87f850c2205bc231bfdd858256036c0e4db)，附[原许可](qilv-writing/assets/LICENSE-pingshui.txt)。骈文声韵台账与七律试作的《广韵》资料来自 [Project NK2028](https://github.com/nk2028/tshet-uinh-data)（CC0-1.0），通过 [TshetUinh.js](https://github.com/nk2028/tshet-uinh-js) 0.15.4 检索，骈文字形转换使用 [OpenCC-JS](https://www.npmjs.com/package/opencc-js) 1.4.2。仓库未打包这些工具。原典、第三方材料及本项目分析应分别看待。
 
 [更新日志](CHANGELOG.md)
